@@ -1,0 +1,5 @@
+{
+  "name": "claude-tema-creme",
+  "owner": { "name": "djefleyflorentino" },
+  "plugins": [{ "name": "tema-creme", "source": "./" }]
+}
