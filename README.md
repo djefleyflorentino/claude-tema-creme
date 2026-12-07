@@ -1,6 +1,6 @@
 # Tema creme para o Claude
 
-Um tema (mod) para o app do Claude no desktop e no celular: fundo creme quente, cartões em papel claro, texto marrom-escuro; botões, links e barras de uso mantêm o azul original do app. O modo escuro usa tons de papel sob luz baixa.
+Um tema (mod) para o app do Claude no desktop e no celular: fundo creme quente, cartões em papel claro, texto marrom-escuro; botões, links e barras de uso mantêm o azul original do app. Semelhante como era antigamente antes de mudar para a interface branca que tem hoje. O modo escuro usa tons de papel sob luz baixa.
 
 As cores ficam em `hooks/cores.js`.
 
